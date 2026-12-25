@@ -1,0 +1,3 @@
+{
+  "mcpServers": {"islamic": {"type": "stdio", "command": "python3", "args": ["${CURSOR_PLUGIN_ROOT}/server/islamic_mcp.py"]}}
+}
