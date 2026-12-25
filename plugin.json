@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "arabic-islamic-toolkit",
+  "displayName": "Arabic Islamic Toolkit",
+  "version": "1.0.0",
+  "description": "Prayer times with a fixed calculation method per country, Hijri date conversion marked as calculated, and Quran text with its surah:ayah reference. Every value comes from a named public source; no tafsir and no interpretation is produced.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online", "url": "https://www.mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/arabic-islamic-toolkit",
+  "license": "MIT",
+  "keywords": ["prayer times", "مواقيت الصلاة", "hijri", "تقويم هجري", "quran", "قرآن", "arabic", "islamic"]
+}
