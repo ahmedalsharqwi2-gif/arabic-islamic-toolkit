@@ -1,0 +1,13 @@
+{
+  "name": "arabic-islamic-toolkit",
+  "version": "1.0.0",
+  "description": "Prayer times (fixed method per country), calculated Hijri date, and Quran text with its reference, each from a named public source. No tafsir, no interpretation.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/arabic-islamic-toolkit",
+  "license": "MIT",
+  "keywords": ["prayer-times", "hijri-calendar", "quran", "arabic", "islamic"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
